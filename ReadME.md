@@ -27,6 +27,12 @@ python3.12 --version
 pip3.12 --version
 ```
 
+### Prerequisites (macOS Users)
+This project uses XGBoost, which requires the OpenMP library on macOS. If you encounter an `OSError` related to `libxgboost.dylib`, install `libomp` via Homebrew:
+
+```bash
+brew install libomp
+```
 
 ### Installation Steps
 
@@ -110,6 +116,7 @@ The notebooks are pre-configured to **load existing trained models**, so you can
 4. The models will train from scratch and save new artifacts.
 
 ---
+
 
 ## Project Structure
 
