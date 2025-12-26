@@ -2,9 +2,15 @@
 
 ## Setup
 
+### Prerequisites
+- **Python 3.12.2** (recommended)
+- pip (Python package manager)
+
+### Installation Steps
+
 1. **Create Virtual Environment**
    ```bash
-   python -m venv .venv
+   python3.12 -m venv .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    ```
 
