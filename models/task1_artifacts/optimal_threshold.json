@@ -1,0 +1,8 @@
+{
+    "optimal_threshold": 0.34077503904684614,
+    "f1_score": 0.6100524716429362,
+    "precision": 0.6263113127303658,
+    "recall": 0.5946164199192463,
+    "default_threshold": 0.5,
+    "optimization_date": "2025-12-26 02:15:51"
+}

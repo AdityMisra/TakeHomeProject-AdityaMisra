@@ -1,0 +1,41 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment Variables
+.env
+.env.local
+
+# Temporary Files
+*.tmp
+*.log
+
+# Large Data Files (optional - uncomment if needed)
+# data/census-bureau.data
+# *.csv
+
+# Keep model artifacts for reproducibility
+# Do not ignore models/ - we want these in the repo

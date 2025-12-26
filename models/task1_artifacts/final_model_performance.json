@@ -1,0 +1,24 @@
+{
+    "model_name": "LightGBM + Sample Weights + Tuned + Optimal Threshold",
+    "test_set_metrics": {
+        "pr_auc_sample": 0.6735260747936045,
+        "pr_auc_population": 0.6780307718320399,
+        "f1_score": 0.6105896886815583,
+        "precision": 0.634572104571936,
+        "recall": 0.5883539961195248,
+        "roc_auc": 0.951990585495259
+    },
+    "confusion_matrix": [
+        [
+            54824,
+            1318
+        ],
+        [
+            1506,
+            2209
+        ]
+    ],
+    "test_set_size": 59857,
+    "positive_class_ratio": 0.062064587266318055,
+    "evaluation_date": "2025-12-26 02:15:51"
+}

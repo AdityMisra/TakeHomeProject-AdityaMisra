@@ -1,0 +1,17 @@
+{
+    "best_params": {
+        "colsample_bytree": 0.6072887302606199,
+        "learning_rate": 0.02888859215118568,
+        "min_child_samples": 44,
+        "n_estimators": 314,
+        "num_leaves": 100,
+        "reg_alpha": 0.6557226353807422,
+        "reg_lambda": 0.38539662096556504,
+        "subsample": 0.8726454675891159
+    },
+    "best_cv_score": 0.6676270061726377,
+    "n_iterations": 50,
+    "cv_folds": 5,
+    "scoring_metric": "average_precision",
+    "tuning_date": "2025-12-26 02:15:51"
+}

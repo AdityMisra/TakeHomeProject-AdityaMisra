@@ -1,0 +1,53 @@
+{
+  "0": {
+    "name": "High-Net-Worth Investors",
+    "sample_size": 51125,
+    "population_estimate": 89398582,
+    "population_percentage": 25.7,
+    "avg_age": 50.3,
+    "avg_weeks_worked": 10.0,
+    "high_income_percentage": 2.0
+  },
+  "1": {
+    "name": "Homemakers & Retirees",
+    "sample_size": 25451,
+    "population_estimate": 44542221,
+    "population_percentage": 12.8,
+    "avg_age": 49.2,
+    "avg_weeks_worked": 35.4,
+    "high_income_percentage": 24.2
+  },
+  "2": {
+    "name": "Children & Dependents",
+    "sample_size": 55389,
+    "population_estimate": 92744379,
+    "population_percentage": 26.7,
+    "avg_age": 8.3,
+    "avg_weeks_worked": 1.0,
+    "high_income_percentage": 0.0
+  },
+  "3": {
+    "name": "Active Workers",
+    "sample_size": 63652,
+    "population_estimate": 113523968,
+    "population_percentage": 32.7,
+    "avg_age": 37.1,
+    "avg_weeks_worked": 47.0,
+    "high_income_percentage": 6.7
+  },
+  "4": {
+    "name": "Affluent Investors",
+    "sample_size": 3906,
+    "population_estimate": 7036740,
+    "population_percentage": 2.0,
+    "avg_age": 43.8,
+    "avg_weeks_worked": 41.5,
+    "high_income_percentage": 30.2
+  },
+  "_metadata": {
+    "total_sample_size": 199523,
+    "total_population_represented": 347245892,
+    "optimal_k": 5,
+    "notes": "Population estimates based on census fnlwgt (stratified sampling weights)"
+  }
+}
